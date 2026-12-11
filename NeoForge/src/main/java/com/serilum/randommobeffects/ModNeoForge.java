@@ -1,7 +1,7 @@
 package com.serilum.randommobeffects;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.randommobeffects.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.randommobeffects.neoforge.events.NeoForgeAddEffectEvent;
 import com.serilum.randommobeffects.util.Reference;

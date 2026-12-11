@@ -1,9 +1,9 @@
 package com.serilum.randommobeffects.util;
 
-import com.natamus.collective.config.DuskConfig;
-import com.natamus.collective.config.DuskConfigMigration;
-import com.natamus.collective.data.GlobalVariables;
-import com.natamus.collective.functions.ConfigFunctions;
+import com.serilum.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfigMigration;
+import com.serilum.collective.data.GlobalVariables;
+import com.serilum.collective.functions.ConfigFunctions;
 import com.serilum.randommobeffects.config.ConfigHandler;
 import net.minecraft.core.Holder;
 import net.minecraft.core.Registry;
