@@ -13,7 +13,7 @@ public class ConfigHandler extends DuskConfig {
 	@Entry(min = 1, max = 50) public static int potionEffectLevel = 1;
 	@Entry public static boolean hideEffectParticles = false;
 	@Entry public static boolean disableCreepers = true;
-	@Entry(registry = "mob_effect") public static String effectBlacklist = "minecraft:instant_health,minecraft:instant_damage,minecraft:invisibility,minecraft:wither,minecraft:glowing,minecraft:levitation,minecraft:bad_omen,minecraft:hero_of_the_village";
+	@Entry(registry = "mob_effect") public static String effectBlacklist = "minecraft:instant_health,minecraft:instant_damage,minecraft:invisibility,minecraft:wither,minecraft:glowing,minecraft:levitation,minecraft:bad_omen,minecraft:hero_of_the_village,minecells:protected";
 
 	public static void initConfig() {
 		configMetaData.put("potionEffectLevel", Arrays.asList(
